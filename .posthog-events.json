@@ -1,0 +1,62 @@
+[
+  {
+    "event": "user_signed_in",
+    "description": "User successfully signed in with email and password",
+    "file": "src/app/(auth)/sign-in.tsx"
+  },
+  {
+    "event": "user_sign_in_failed",
+    "description": "User attempted to sign in but encountered an error",
+    "file": "src/app/(auth)/sign-in.tsx"
+  },
+  {
+    "event": "user_signed_up",
+    "description": "User completed email verification and signed up successfully",
+    "file": "src/app/(auth)/sign-up.tsx"
+  },
+  {
+    "event": "user_sign_up_failed",
+    "description": "User attempted to sign up but encountered an error",
+    "file": "src/app/(auth)/sign-up.tsx"
+  },
+  {
+    "event": "user_signed_out",
+    "description": "User signed out from the settings screen",
+    "file": "src/app/(tabs)/settings.tsx"
+  },
+  {
+    "event": "profile_updated",
+    "description": "User saved profile changes (name or password)",
+    "file": "src/app/(tabs)/settings.tsx"
+  },
+  {
+    "event": "profile_image_updated",
+    "description": "User successfully updated their profile image",
+    "file": "src/app/(tabs)/settings.tsx"
+  },
+  {
+    "event": "subscription_card_expanded",
+    "description": "User tapped a subscription card in the All Subscriptions list to expand details",
+    "file": "components/Layout/AllSubscriptionSection/SubscriptionCard.tsx"
+  },
+  {
+    "event": "cancel_subscription_tapped",
+    "description": "User tapped the Cancel Subscription button on a subscription card",
+    "file": "components/Layout/AllSubscriptionSection/SubscriptionCard.tsx"
+  },
+  {
+    "event": "view_all_upcoming_tapped",
+    "description": "User tapped 'View all' in the Upcoming section",
+    "file": "components/Layout/UpcomingSection/UpcomingSection.tsx"
+  },
+  {
+    "event": "view_all_subscriptions_tapped",
+    "description": "User tapped 'View all' in the All Subscriptions section",
+    "file": "components/Layout/AllSubscriptionSection/AllSubscriptionsSection.tsx"
+  },
+  {
+    "event": "subscription_detail_viewed",
+    "description": "User navigated to the subscription detail page",
+    "file": "src/app/subscriptions/[id].tsx"
+  }
+]

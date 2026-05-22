@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Noto Sans", sans-serif;
+}
+
+@theme {
+  /* --color-dark: var(--dark-color);
+  --color-primary: var(--primary-color); */
+  /* --color-light: var(--color-light);
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-tertiary: var(--color-tertiary);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-background: var(--color-background);
+  --color-destructive: var(--color-destructive);
+  --color-success: var(--color-success); */
+}
+
+:root {
+  --dark-color: #171717;
+  --light-color: #f8f7f7;
+  --primary-color: #7d7abc;
+  --color-secondary: #ef767a;
+  --color-tertiary: #dabe1c;
+  --color-text-primary: #171717;
+  --color-text-secondary: #5a5a5a;
+  --color-background: #f8f7f7;
+  --color-destructive: #c91717;
+  --color-success: #23f0c7;
+
+  /* dark theme */
+  --color-background-dark: #171717;
+  --color-foreground-dark: #000000;
+  --color-text-primary-dark: #f8f7f7;
+  --color-text-secondary-dark: #d6d4d4;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --color-dark: #171717;
+    --color-light: #f8f7f7;
+    --color-primary: #7d7abc;
+    --color-secondary: #ef767a;
+    --color-tertiary: #ffe347;
+    --color-text-primary: #f8f7f7;
+    --color-text-secondary: #d6d4d4;
+    --color-background: #171717;
+    --color-destructive: #c91717;
+    --color-success: #23f0c7;
+  }
+} */
